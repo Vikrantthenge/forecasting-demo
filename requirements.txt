@@ -1,0 +1,8 @@
+streamlit>=1.24
+pandas
+numpy
+prophet
+statsmodels
+scikit-learn
+matplotlib
+plotly
